@@ -4,9 +4,9 @@ import Image from "next/image";
 
 export default function About() {
   return (
-    <section id="about" className="py-20 px-10 bg-purple-100">
+    <section id="about" className="py-20 px-10 bg-purple-200">
       <motion.h2
-        className="text-center text-4xl font-bold mb-12 text-blue-400"
+        className="text-center text-4xl font-bold mb-12 text-black-400"
         initial={{ opacity: 0, y: 40 }}
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.7 }}
@@ -30,7 +30,7 @@ export default function About() {
         </motion.div>
 
         <motion.p
-          className="text-lg text-gray-300 leading-relaxed"
+          className="text-lg text-pink-600 leading-relaxed"
           initial={{ x: 60, opacity: 0 }}
           whileInView={{ x: 0, opacity: 1 }}
           transition={{ duration: 0.7 }}
